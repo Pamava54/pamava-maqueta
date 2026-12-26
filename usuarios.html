@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usuarios y roles | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+  <a class="visually-hidden-focusable btn btn-primary" href="#contenido">Ir al contenido</a>
+
+  <div class="d-lg-flex">
+
+    <!-- MENÚ: fijo desde 992 px (lg); en tablet y celular se abre con el botón -->
+    <nav class="menu offcanvas-lg offcanvas-start" id="menu" tabindex="-1" aria-label="Menú principal">
+      <div class="d-flex justify-content-between align-items-center p-3">
+        <span class="nombre">PAMAVA</span>
+        <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu">Cerrar</button>
+      </div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="panel.html">Panel</a></li>
+          <li class="nav-item"><a class="nav-link" href="recibo.html">Recibo de mercancía</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventario.html">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios y etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="caja.html">Caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="cierre.html">Cierre de caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="reportes.html">Reportes de mermas</a></li>
+          <li class="nav-item"><a class="nav-link active" href="usuarios.html" aria-current="page">Usuarios y roles</a></li>
+        </ul>
+    </nav>
+
+    <div class="flex-grow-1" style="min-width: 0">
+      <header class="barra d-flex flex-wrap justify-content-between align-items-center gap-2 px-3 px-lg-4 py-2">
+        <button class="btn btn-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">Menú</button>
+        <nav aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="panel.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Usuarios y roles</li>
+          </ol>
+        </nav>
+        <a class="btn btn-outline-primary" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <main id="contenido" class="px-3 px-lg-4 py-4">
+        <h1>Usuarios y roles</h1>
+        <p class="text-secondary">Cada rol ve solo los módulos que necesita.</p>
+        <div id="aviso" class="aviso mb-3" role="status"></div>
+        <a class="btn btn-primary mb-3" href="registro.html">Registrar usuario</a>
+          <table class="table align-middle apilada">
+            <caption class="visually-hidden">Usuarios</caption>
+            <thead><tr><th scope="col">Usuario</th><th scope="col">Rol</th><th scope="col">Módulos</th><th scope="col">Estado</th></tr></thead>
+            <tbody>
+              <tr><td data-titulo="Usuario">admin</td><td data-titulo="Rol">Administrador</td><td data-titulo="Módulos">Todos</td><td data-titulo="Estado">Activo</td></tr>
+              <tr><td data-titulo="Usuario">recibo</td><td data-titulo="Rol">Auxiliar de recibo</td><td data-titulo="Módulos">Panel, recibo</td><td data-titulo="Estado">Activo</td></tr>
+              <tr><td data-titulo="Usuario">inventario</td><td data-titulo="Rol">Auxiliar de inventario</td><td data-titulo="Módulos">Panel, inventario, precios</td><td data-titulo="Estado">Activo</td></tr>
+              <tr><td data-titulo="Usuario">cajero</td><td data-titulo="Rol">Cajero</td><td data-titulo="Módulos">Panel, caja, cierre</td><td data-titulo="Estado">Activo</td></tr>
+            </tbody>
+          </table>
+
+      </main>
+
+      <footer class="px-3 px-lg-4 pb-4"><a class="btn btn-outline-primary" href="estilos.html">Plantilla de estilos</a></footer>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

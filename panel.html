@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+  <a class="visually-hidden-focusable btn btn-primary" href="#contenido">Ir al contenido</a>
+
+  <div class="d-lg-flex">
+
+    <!-- MENÚ: fijo desde 992 px (lg); en tablet y celular se abre con el botón -->
+    <nav class="menu offcanvas-lg offcanvas-start" id="menu" tabindex="-1" aria-label="Menú principal">
+      <div class="d-flex justify-content-between align-items-center p-3">
+        <span class="nombre">PAMAVA</span>
+        <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu">Cerrar</button>
+      </div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link active" href="panel.html" aria-current="page">Panel</a></li>
+          <li class="nav-item"><a class="nav-link" href="recibo.html">Recibo de mercancía</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventario.html">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios y etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="caja.html">Caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="cierre.html">Cierre de caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="reportes.html">Reportes de mermas</a></li>
+          <li class="nav-item"><a class="nav-link" href="usuarios.html">Usuarios y roles</a></li>
+        </ul>
+    </nav>
+
+    <div class="flex-grow-1" style="min-width: 0">
+      <header class="barra d-flex flex-wrap justify-content-between align-items-center gap-2 px-3 px-lg-4 py-2">
+        <button class="btn btn-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">Menú</button>
+        <nav aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item active" aria-current="page">Inicio</li>
+          </ol>
+        </nav>
+        <a class="btn btn-outline-primary" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <main id="contenido" class="px-3 px-lg-4 py-4">
+        <h1>Panel</h1>
+        <p class="text-secondary">Lo que necesita atención hoy en el minimercado.</p>
+        <div id="aviso" class="aviso mb-3" role="status"></div>
+        <!-- GRILLA: dos tarjetas por fila en celular y cuatro desde 1200 px (xl) -->
+        <div class="row g-3 mb-4">
+          <div class="col-6 col-xl-3"><div class="dato">Ventas de hoy<strong>$&nbsp;1.045.800</strong></div></div>
+          <div class="col-6 col-xl-3"><div class="dato">Mermas del mes<strong>$&nbsp;394.000</strong></div></div>
+          <div class="col-6 col-xl-3"><div class="dato">Bajo stock mínimo<strong>2 productos</strong></div></div>
+          <div class="col-6 col-xl-3"><div class="dato">Próximos a vencer<strong>1 producto</strong></div></div>
+        </div>
+        <h2>Alertas</h2>
+          <table class="table align-middle apilada">
+            <caption class="visually-hidden">Alertas de productos</caption>
+            <thead><tr><th scope="col">Producto</th><th scope="col">Situación</th><th scope="col">Detalle</th><th scope="col">Acción</th></tr></thead>
+            <tbody>
+              <tr><td data-titulo="Producto">Leche entera 1 L</td><td data-titulo="Situación"><span class="estado alerta">Vence pronto</span></td><td data-titulo="Detalle">18 unidades vencen en 3 días</td><td data-titulo="Acción">Rebajar precio o rotar</td></tr>
+              <tr><td data-titulo="Producto">Aceite vegetal 1 L</td><td data-titulo="Situación"><span class="estado bajo">Stock bajo</span></td><td data-titulo="Detalle">4 unidades, mínimo 10</td><td data-titulo="Acción">Hacer pedido</td></tr>
+              <tr><td data-titulo="Producto">Jabón de tocador 120 g</td><td data-titulo="Situación"><span class="estado bajo">Stock bajo</span></td><td data-titulo="Detalle">6 unidades, mínimo 12</td><td data-titulo="Acción">Hacer pedido</td></tr>
+            </tbody>
+          </table>
+
+      </main>
+
+      <footer class="px-3 px-lg-4 pb-4"><a class="btn btn-outline-primary" href="estilos.html">Plantilla de estilos</a></footer>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

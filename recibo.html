@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recibo de mercancía | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+  <a class="visually-hidden-focusable btn btn-primary" href="#contenido">Ir al contenido</a>
+
+  <div class="d-lg-flex">
+
+    <!-- MENÚ: fijo desde 992 px (lg); en tablet y celular se abre con el botón -->
+    <nav class="menu offcanvas-lg offcanvas-start" id="menu" tabindex="-1" aria-label="Menú principal">
+      <div class="d-flex justify-content-between align-items-center p-3">
+        <span class="nombre">PAMAVA</span>
+        <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu">Cerrar</button>
+      </div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="panel.html">Panel</a></li>
+          <li class="nav-item"><a class="nav-link active" href="recibo.html" aria-current="page">Recibo de mercancía</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventario.html">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios y etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="caja.html">Caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="cierre.html">Cierre de caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="reportes.html">Reportes de mermas</a></li>
+          <li class="nav-item"><a class="nav-link" href="usuarios.html">Usuarios y roles</a></li>
+        </ul>
+    </nav>
+
+    <div class="flex-grow-1" style="min-width: 0">
+      <header class="barra d-flex flex-wrap justify-content-between align-items-center gap-2 px-3 px-lg-4 py-2">
+        <button class="btn btn-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">Menú</button>
+        <nav aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="panel.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Recibo de mercancía</li>
+          </ol>
+        </nav>
+        <a class="btn btn-outline-primary" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <main id="contenido" class="px-3 px-lg-4 py-4">
+        <h1>Recibo de mercancía</h1>
+        <p class="text-secondary">Compare lo facturado con lo que llega antes de firmar.</p>
+        <div id="aviso" class="aviso mb-3" role="status"></div>
+        <div class="row g-3 mb-4">
+          <div class="col-12 col-md-4"><label class="form-label" for="proveedor">Proveedor</label><select class="form-select" id="proveedor"><option>Distribuidora de ejemplo</option></select></div>
+          <div class="col-12 col-md-4"><label class="form-label" for="factura">N.º de factura</label><input class="form-control" id="factura" type="text" value="FV-2045"></div>
+          <div class="col-12 col-md-4"><label class="form-label" for="fecha">Fecha de recibo</label><input class="form-control" id="fecha" type="date" value="2026-12-28"></div>
+        </div>
+          <table class="table align-middle apilada">
+            <caption class="visually-hidden">Productos del recibo</caption>
+            <thead><tr><th scope="col">Producto</th><th scope="col" class="num">Facturado</th><th scope="col">Recibido</th><th scope="col" class="num">Diferencia</th><th scope="col">Vencimiento</th><th scope="col">Novedad</th></tr></thead>
+            <tbody>
+              <tr><td data-titulo="Producto">Arroz blanco 500 g</td><td data-titulo="Facturado" class="num">50</td><td data-titulo="Recibido"><input class="form-control" aria-label="Recibido de arroz" value="50" inputmode="numeric"></td><td data-titulo="Diferencia" class="num">0</td><td data-titulo="Vencimiento">15/10/2027</td><td data-titulo="Novedad">Sin novedad</td></tr>
+              <tr><td data-titulo="Producto">Leche entera 1 L</td><td data-titulo="Facturado" class="num">48</td><td data-titulo="Recibido"><input class="form-control" aria-label="Recibido de leche" value="46" inputmode="numeric"></td><td data-titulo="Diferencia" class="num"><b>−2</b></td><td data-titulo="Vencimiento">12/01/2027</td><td data-titulo="Novedad"><span class="estado alerta">Avería: 2</span></td></tr>
+              <tr><td data-titulo="Producto">Aceite vegetal 1 L</td><td data-titulo="Facturado" class="num">24</td><td data-titulo="Recibido"><input class="form-control" aria-label="Recibido de aceite" value="23" inputmode="numeric"></td><td data-titulo="Diferencia" class="num"><b>−1</b></td><td data-titulo="Vencimiento">30/08/2027</td><td data-titulo="Novedad"><span class="estado alerta">Faltante: 1</span></td></tr>
+            </tbody>
+          </table>
+        <div class="d-grid gap-2 d-sm-flex flex-wrap mt-3">
+          <button class="btn btn-primary" type="button" data-aviso="Recibo guardado. El inventario se actualizó con 119 unidades y quedaron 2 novedades en el acta.">Confirmar recibo</button>
+          <button class="btn btn-outline-primary" type="button" data-aviso="Acta de recibo generada para FV-2045.">Generar acta</button>
+          <button class="btn btn-outline-primary" type="button" data-aviso="Producto rechazado. Escriba la causa para el proveedor.">Rechazar producto</button>
+        </div>
+
+      </main>
+
+      <footer class="px-3 px-lg-4 pb-4"><a class="btn btn-outline-primary" href="estilos.html">Plantilla de estilos</a></footer>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

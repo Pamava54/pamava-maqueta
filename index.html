@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+
+  <!-- GRILLA: en celular una columna; desde 768 px (md), dos columnas -->
+  <div class="container-fluid ingreso">
+    <div class="row min-vh-100">
+
+      <header class="col-12 col-md-5 marca d-flex flex-column justify-content-center p-4 p-lg-5">
+      <svg viewBox="0 0 120 100" role="img" aria-label="Logo de PAMAVA: canastilla de compras con un código de barras">
+        <path d="M30 42C30 6 90 6 90 42" fill="none" stroke="#D4AF37" stroke-width="7"/>
+        <path d="M8 42h104l-13 52H21z" fill="#fff"/>
+        <path fill="#800020" d="M32 54h5v28h-5zM42 54h9v28h-9zM56 54h4v28h-4zM65 54h9v28h-9zM79 54h4v28h-4z"/>
+      </svg>
+        <strong>PAMAVA</strong>
+        <span>Sistema de gestión para minimercados</span>
+        <span>Controla. Cuadra. Crece.</span>
+      </header>
+
+      <main class="col-12 col-md-7 d-flex flex-column justify-content-center p-4 p-lg-5">
+        <h1>Iniciar sesión</h1>
+        <p>Ingrese con el usuario que le asignó el administrador.</p>
+        <div id="aviso" class="aviso mb-3" role="alert"></div>
+        <form id="form-ingreso" novalidate>
+          <div class="mb-3">
+            <label class="form-label" for="usuario">Usuario</label>
+            <input class="form-control" id="usuario" type="text" aria-describedby="usuario-ayuda usuario-error" autocomplete="off">
+            <div class="form-text" id="usuario-ayuda">Prueba: admin</div>
+            <div class="invalid-feedback" id="usuario-error"></div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="clave">Contraseña</label>
+            <input class="form-control" id="clave" type="password" aria-describedby="clave-ayuda clave-error" autocomplete="off">
+            <div class="form-text" id="clave-ayuda">Prueba: pamava</div>
+            <div class="invalid-feedback" id="clave-error"></div>
+          </div>
+          <div class="d-grid gap-2 d-sm-flex">
+            <button class="btn btn-primary" type="submit">Ingresar</button>
+            <a class="btn btn-outline-primary" href="registro.html">Registrar usuario</a>
+          </div>
+        </form>
+        <p class="form-text mt-3">Maqueta académica. No escriba contraseñas ni datos reales.</p>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

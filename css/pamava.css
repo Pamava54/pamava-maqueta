@@ -1,0 +1,94 @@
+/* =====================================================
+   PAMAVA - Estilos propios sobre Bootstrap 5.3
+   Se carga DESPUÉS de bootstrap.min.css para poder cambiarlo.
+   ===================================================== */
+
+/* 1. PALETA: tres colores, definidos una sola vez */
+:root {
+  --borgona: #800020;
+  --dorado: #D4AF37;
+  --crema: #FBF3E0;
+  --texto: #2B1A20;
+  --bs-body-color: var(--texto);          /* color de texto de Bootstrap */
+  --bs-body-font-family: Arial, Helvetica, sans-serif;
+  --bs-border-color: #E3D3AC;
+  --bs-secondary-color: #5C4A42;
+}
+h1, h2, h3 { color: var(--borgona); font-weight: 700; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.15rem; }
+
+/* 2. BOTONES: se cambian las variables, no todo el botón */
+.btn { min-height: 48px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.btn-primary {
+  --bs-btn-bg: var(--dorado);          --bs-btn-color: var(--borgona);          --bs-btn-border-color: var(--borgona);
+  --bs-btn-hover-bg: #E3C25A;          --bs-btn-hover-color: var(--borgona);    --bs-btn-hover-border-color: var(--borgona);
+  --bs-btn-active-bg: #C39C28;         --bs-btn-active-color: var(--borgona);
+  --bs-btn-disabled-bg: var(--dorado); --bs-btn-disabled-color: var(--borgona); --bs-btn-disabled-opacity: 1;
+}
+.btn-outline-primary {
+  --bs-btn-bg: #fff;               --bs-btn-color: var(--borgona); --bs-btn-border-color: var(--borgona);
+  --bs-btn-hover-bg: var(--borgona); --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--borgona); --bs-btn-active-color: #fff;
+}
+
+/* 3. FORMULARIOS */
+.form-label { font-weight: 700; margin-bottom: .25rem; }
+.form-control, .form-select { min-height: 48px; border-color: #8A6F5E; }
+.form-control.is-invalid { border: 2px solid var(--borgona); background-image: none; }
+.invalid-feedback { color: var(--borgona); font-weight: 700; }
+:focus-visible, .form-control:focus, .form-select:focus {
+  outline: 3px solid var(--dorado) !important; outline-offset: 2px; box-shadow: 0 0 0 2px var(--texto) !important;
+}
+.aviso { background: #fff; border: 2px solid var(--dorado); border-radius: .5rem; padding: .75rem 1rem; }
+.aviso.error { border-color: var(--borgona); }
+.aviso:empty { display: none; }
+
+/* 4. INGRESO Y REGISTRO: marca a la izquierda, formulario a la derecha */
+.ingreso { min-height: 100vh; background: var(--crema); }
+.marca { background: var(--borgona); color: #fff; border-right: 10px solid var(--dorado); }
+.marca svg { width: 120px; }
+.marca strong { color: var(--dorado); font-size: 3.5rem; line-height: 1.1; }
+.ingreso h1 { border-bottom: 4px solid var(--dorado); padding-bottom: .5rem; }
+
+/* 5. MENÚ Y ENCABEZADO DE LOS MÓDULOS */
+.menu { background: var(--borgona); --bs-offcanvas-width: 260px; --bs-offcanvas-bg: var(--borgona); }
+.menu .nombre { color: var(--dorado); font-size: 1.6rem; font-weight: 700; }
+.menu .nav-link { color: #fff; min-height: 48px; display: flex; align-items: center; border-left: 6px solid transparent; }
+.menu .nav-link:hover { text-decoration: underline; color: #fff; }
+.menu .nav-link.active { background: var(--crema); color: var(--borgona); font-weight: 700; border-color: var(--dorado); }
+.barra { border-bottom: 1px solid var(--bs-border-color); }
+.breadcrumb { align-items: center; }
+.breadcrumb a { color: var(--borgona); display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; }
+@media (min-width: 992px) {
+  /* Bootstrap deja transparente este menú en pantallas grandes; aquí se le devuelve el color */
+  .menu { width: 230px; min-height: 100vh; flex: none; background: var(--borgona) !important; }
+}
+
+/* 6. TARJETAS Y ETIQUETAS */
+.dato { background: var(--crema); border-radius: .5rem; padding: 1rem; height: 100%; }
+.dato strong { display: block; font-size: 1.6rem; color: var(--borgona); }
+.estado { display: inline-block; border: 2px solid #8A6F5E; border-radius: .3rem; padding: .1rem .5rem; font-weight: 700; font-size: .875rem; background: #fff; }
+.estado.alerta { background: var(--borgona); border-color: var(--borgona); color: #fff; }
+.estado.bajo { border-color: var(--dorado); }
+.barra-merma { height: 24px; background: var(--borgona); }
+
+@media (max-width: 575.98px) { .dato strong { font-size: 1.2rem; } .dato { padding: .75rem; } }
+
+/* 7. TABLAS: en celular cada fila se vuelve una tarjeta */
+.table { --bs-table-bg: transparent; }
+.table th { background: var(--crema); color: var(--borgona); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 767.98px) {
+  .apilada thead { display: none; }
+  .apilada tr { display: block; border: 1px solid var(--bs-border-color); border-radius: .5rem; margin-bottom: .75rem; padding: .25rem .75rem; }
+  .apilada td { display: flex; justify-content: space-between; align-items: center; gap: 1rem; border: 0; padding: .4rem 0; text-align: right; }
+  .apilada td::before { content: attr(data-titulo); font-weight: 700; text-align: left; color: var(--borgona); }
+  .apilada td input { max-width: 110px; }
+}
+
+/* 8. MARCA DE AGUA */
+.marca-agua {
+  position: fixed; inset: 0; display: grid; place-items: center; pointer-events: none; z-index: 2000;
+  font-size: min(8vw, 120px); font-weight: 700; white-space: nowrap; color: var(--dorado); opacity: .2; transform: rotate(-22deg);
+}

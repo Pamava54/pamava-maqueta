@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportes de mermas | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+  <a class="visually-hidden-focusable btn btn-primary" href="#contenido">Ir al contenido</a>
+
+  <div class="d-lg-flex">
+
+    <!-- MENÚ: fijo desde 992 px (lg); en tablet y celular se abre con el botón -->
+    <nav class="menu offcanvas-lg offcanvas-start" id="menu" tabindex="-1" aria-label="Menú principal">
+      <div class="d-flex justify-content-between align-items-center p-3">
+        <span class="nombre">PAMAVA</span>
+        <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu">Cerrar</button>
+      </div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="panel.html">Panel</a></li>
+          <li class="nav-item"><a class="nav-link" href="recibo.html">Recibo de mercancía</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventario.html">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios y etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="caja.html">Caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="cierre.html">Cierre de caja</a></li>
+          <li class="nav-item"><a class="nav-link active" href="reportes.html" aria-current="page">Reportes de mermas</a></li>
+          <li class="nav-item"><a class="nav-link" href="usuarios.html">Usuarios y roles</a></li>
+        </ul>
+    </nav>
+
+    <div class="flex-grow-1" style="min-width: 0">
+      <header class="barra d-flex flex-wrap justify-content-between align-items-center gap-2 px-3 px-lg-4 py-2">
+        <button class="btn btn-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">Menú</button>
+        <nav aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="panel.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Reportes de mermas</li>
+          </ol>
+        </nav>
+        <a class="btn btn-outline-primary" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <main id="contenido" class="px-3 px-lg-4 py-4">
+        <h1>Reportes de mermas</h1>
+        <p class="text-secondary">El vencimiento explica casi la mitad de lo perdido en diciembre.</p>
+        <div id="aviso" class="aviso mb-3" role="status"></div>
+        <div class="row g-3">
+          <div class="col-12 col-md-4"><label class="form-label" for="periodo">Período</label><select class="form-select" id="periodo"><option>Diciembre de 2026</option></select></div>
+          <div class="col-12 col-md-4"><label class="form-label" for="categoria">Categoría</label><select class="form-select" id="categoria"><option>Todas</option></select></div>
+        </div>
+        <div class="d-grid gap-2 d-sm-flex flex-wrap mt-3">
+          <button class="btn btn-primary" type="button" data-aviso="Reporte exportado en PDF.">Exportar PDF</button>
+          <button class="btn btn-outline-primary" type="button" data-aviso="Reporte exportado en Excel.">Exportar Excel</button>
+        </div>
+        <h2 class="mt-4">Mermas por causa: $&nbsp;394.000</h2>
+        <div class="row align-items-center g-2 my-1">
+          <div class="col-7 col-md-3">Vencimiento</div>
+          <div class="col-5 col-md-2 order-md-3 num">$&nbsp;186.000</div>
+          <div class="col-12 col-md-7"><div class="barra-merma" style="width: 100%"></div></div>
+        </div>
+        <div class="row align-items-center g-2 my-1">
+          <div class="col-7 col-md-3">Avería</div>
+          <div class="col-5 col-md-2 order-md-3 num">$&nbsp;94.500</div>
+          <div class="col-12 col-md-7"><div class="barra-merma" style="width: 51%"></div></div>
+        </div>
+        <div class="row align-items-center g-2 my-1">
+          <div class="col-7 col-md-3">Faltante en recibo</div>
+          <div class="col-5 col-md-2 order-md-3 num">$&nbsp;72.000</div>
+          <div class="col-12 col-md-7"><div class="barra-merma" style="width: 39%"></div></div>
+        </div>
+        <div class="row align-items-center g-2 my-1">
+          <div class="col-7 col-md-3">Error de conteo</div>
+          <div class="col-5 col-md-2 order-md-3 num">$&nbsp;41.500</div>
+          <div class="col-12 col-md-7"><div class="barra-merma" style="width: 22%"></div></div>
+        </div>
+
+      </main>
+
+      <footer class="px-3 px-lg-4 pb-4"><a class="btn btn-outline-primary" href="estilos.html">Plantilla de estilos</a></footer>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

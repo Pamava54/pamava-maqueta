@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plantilla de estilos | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+  <a class="visually-hidden-focusable btn btn-primary" href="#contenido">Ir al contenido</a>
+
+  <div class="d-lg-flex">
+
+    <!-- MENÚ: fijo desde 992 px (lg); en tablet y celular se abre con el botón -->
+    <nav class="menu offcanvas-lg offcanvas-start" id="menu" tabindex="-1" aria-label="Menú principal">
+      <div class="d-flex justify-content-between align-items-center p-3">
+        <span class="nombre">PAMAVA</span>
+        <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu">Cerrar</button>
+      </div>
+        <ul class="nav flex-column">
+          <li class="nav-item"><a class="nav-link" href="panel.html">Panel</a></li>
+          <li class="nav-item"><a class="nav-link" href="recibo.html">Recibo de mercancía</a></li>
+          <li class="nav-item"><a class="nav-link" href="inventario.html">Inventario</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios y etiquetas</a></li>
+          <li class="nav-item"><a class="nav-link" href="caja.html">Caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="cierre.html">Cierre de caja</a></li>
+          <li class="nav-item"><a class="nav-link" href="reportes.html">Reportes de mermas</a></li>
+          <li class="nav-item"><a class="nav-link" href="usuarios.html">Usuarios y roles</a></li>
+        </ul>
+    </nav>
+
+    <div class="flex-grow-1" style="min-width: 0">
+      <header class="barra d-flex flex-wrap justify-content-between align-items-center gap-2 px-3 px-lg-4 py-2">
+        <button class="btn btn-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu">Menú</button>
+        <nav aria-label="Ruta de navegación">
+          <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="panel.html">Inicio</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Plantilla de estilos</li>
+          </ol>
+        </nav>
+        <a class="btn btn-outline-primary" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <main id="contenido" class="px-3 px-lg-4 py-4">
+        <h1>Plantilla de estilos</h1>
+        <p class="text-secondary">Los componentes que usan todas las pantallas de PAMAVA.</p>
+        <div id="aviso" class="aviso mb-3" role="status"></div>
+        <h2>Colores</h2>
+        <div class="row g-3 mb-4">
+          <div class="col-12 col-md-4"><div class="border rounded overflow-hidden h-100"><div style="background: #800020; height: 64px"></div><div class="p-2"><b>Borgoña</b> #800020<br>Menú, títulos y bordes</div></div></div>
+          <div class="col-12 col-md-4"><div class="border rounded overflow-hidden h-100"><div style="background: #D4AF37; height: 64px"></div><div class="p-2"><b>Dorado</b> #D4AF37<br>Botón principal y franjas</div></div></div>
+          <div class="col-12 col-md-4"><div class="border rounded overflow-hidden h-100"><div style="background: #FBF3E0; height: 64px"></div><div class="p-2"><b>Crema</b> #FBF3E0<br>Fondos y tarjetas</div></div></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-lg-6">
+            <h2>Tipografía: Arial</h2>
+            <p class="mb-1" style="font-size: 1.75rem; font-weight: 700; color: var(--borgona)">Título, 28 px</p>
+            <p class="mb-1" style="font-size: 1.15rem; font-weight: 700; color: var(--borgona)">Subtítulo, 18 px</p>
+            <p class="mb-1">Texto y campos, 16 px</p>
+            <p class="form-text">Ayudas y errores, 14 px</p>
+            <h2 class="mt-4">Botones: 48 px de alto</h2>
+            <div class="d-flex flex-wrap gap-2"><button class="btn btn-primary" type="button">Principal</button><button class="btn btn-outline-primary" type="button">Secundario</button></div>
+            <h2 class="mt-4">Estados</h2>
+            <span class="estado">Normal</span> <span class="estado bajo">Stock bajo</span> <span class="estado alerta">Vence pronto</span>
+          </div>
+          <div class="col-12 col-lg-6">
+            <h2>Campos: 48 px de alto</h2>
+            <label class="form-label" for="ej1">Campo normal</label>
+            <input class="form-control" id="ej1" value="Laura Marcela">
+            <div class="form-text mb-3">Texto de ayuda</div>
+            <label class="form-label" for="ej2">Campo con error</label>
+            <input class="form-control is-invalid" id="ej2" value="12.34" aria-invalid="true" aria-describedby="ej2-error">
+            <div class="invalid-feedback mb-3" id="ej2-error">Escriba de 6 a 10 números, sin puntos.</div>
+            <h2 class="mt-4">Avisos</h2>
+            <div class="aviso mb-2">Recibo guardado.</div>
+            <div class="aviso error">Campos por corregir: 1.</div>
+          </div>
+        </div>
+
+      </main>
+
+      <footer class="px-3 px-lg-4 pb-4"><a class="btn btn-outline-primary" href="panel.html">Volver al panel</a></footer>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>

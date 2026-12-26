@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro de usuario | PAMAVA</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pamava.css">
+</head>
+<body>
+  <div class="marca-agua" aria-hidden="true">PAMAVA Soluciones</div>
+
+  <!-- GRILLA: en celular una columna; desde 768 px (md), dos columnas -->
+  <div class="container-fluid ingreso">
+    <div class="row min-vh-100">
+
+      <header class="col-12 col-md-5 marca d-flex flex-column justify-content-center p-4 p-lg-5">
+      <svg viewBox="0 0 120 100" role="img" aria-label="Logo de PAMAVA: canastilla de compras con un código de barras">
+        <path d="M30 42C30 6 90 6 90 42" fill="none" stroke="#D4AF37" stroke-width="7"/>
+        <path d="M8 42h104l-13 52H21z" fill="#fff"/>
+        <path fill="#800020" d="M32 54h5v28h-5zM42 54h9v28h-9zM56 54h4v28h-4zM65 54h9v28h-9zM79 54h4v28h-4z"/>
+      </svg>
+        <strong>PAMAVA</strong>
+        <span>Sistema de gestión para minimercados</span>
+        <span>Controla. Cuadra. Crece.</span>
+      </header>
+
+      <main class="col-12 col-md-7 d-flex flex-column justify-content-center p-4 p-lg-5">
+        <h1>Registro de usuario</h1>
+        <p>Todos los campos son obligatorios.</p>
+        <div id="aviso" class="aviso mb-3" role="alert"></div>
+        <form id="form-registro" novalidate>
+          <div class="row g-3 mb-4">
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="nombres">Nombres</label>
+            <input class="form-control" id="nombres" type="text" aria-describedby="nombres-ayuda nombres-error">
+            <div class="form-text" id="nombres-ayuda">Ejemplo: Laura Marcela</div>
+            <div class="invalid-feedback" id="nombres-error"></div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="apellidos">Apellidos</label>
+            <input class="form-control" id="apellidos" type="text" aria-describedby="apellidos-ayuda apellidos-error">
+            <div class="form-text" id="apellidos-ayuda">Ejemplo: Rojas Díaz</div>
+            <div class="invalid-feedback" id="apellidos-error"></div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="cedula">Cédula</label>
+            <input class="form-control" id="cedula" type="text" aria-describedby="cedula-ayuda cedula-error" inputmode="numeric">
+            <div class="form-text" id="cedula-ayuda">Solo números, sin puntos</div>
+            <div class="invalid-feedback" id="cedula-error"></div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="nacimiento">Fecha de nacimiento</label>
+            <input class="form-control" id="nacimiento" type="date" aria-describedby="nacimiento-ayuda nacimiento-error">
+            <div class="form-text" id="nacimiento-ayuda">Día, mes y año</div>
+            <div class="invalid-feedback" id="nacimiento-error"></div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="correo">Correo</label>
+            <input class="form-control" id="correo" type="email" aria-describedby="correo-ayuda correo-error">
+            <div class="form-text" id="correo-ayuda">Ejemplo: laura@correo.com</div>
+            <div class="invalid-feedback" id="correo-error"></div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <label class="form-label" for="contrasena">Contraseña</label>
+            <input class="form-control" id="contrasena" type="password" aria-describedby="contrasena-ayuda contrasena-error" autocomplete="new-password">
+            <div class="form-text" id="contrasena-ayuda">Mínimo 8 caracteres. Use una inventada</div>
+            <div class="invalid-feedback" id="contrasena-error"></div>
+          </div>
+          </div>
+          <div class="d-grid gap-2 d-sm-flex">
+            <button class="btn btn-primary" type="submit">Registrarme</button>
+            <a class="btn btn-outline-primary" href="index.html">Ya tengo cuenta</a>
+          </div>
+        </form>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/pamava.js"></script>
+</body>
+</html>
